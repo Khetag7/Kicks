@@ -23,7 +23,7 @@ export default defineNuxtConfig({
   },
   
   css: [
-    // '@/assets/styles/style.scss'
+    '@/assets/styles/style.scss'
   ],
   
   
