@@ -1,12 +1,15 @@
 @use '@/assets/styles/variables' as *;
 
-*
-{
+* {
 	font-family: $font-primary;
 	margin: 0;
 	padding: 0;
 	border:0;
 	box-sizing: border-box;
+}
+body
+{
+	background-color: #E7E7E3;
 }
 header
 {
@@ -21,9 +24,9 @@ a
 {
 	text-decoration: none;
 }
-.container
+.g-container
 {
-	max-width: 1440px;
+	max-width: 1880px;
 	margin: 0 auto;
 	width: 100%;
 	padding: 0 60px;
